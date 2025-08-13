@@ -2,6 +2,9 @@
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
+📸 Screenshots
+<img width="1302" height="974" alt="image" src="https://github.com/user-attachments/assets/3716a4e7-cc20-4f09-a584-6b683f01e025" />
+
 ## Get started
 
 1. Install dependencies
